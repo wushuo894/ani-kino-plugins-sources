@@ -1,0 +1,47 @@
+{
+  "tags": [
+    "媒体源",
+    "NAS",
+    "弹幕",
+    "刮削",
+    "官方"
+  ],
+  "plugins": [
+    {
+      "id": "ani-kino-plugin-fnos",
+      "name": "飞牛影视 (fnOS)",
+      "author": "wushuo894",
+      "description": "接入飞牛私有云（fnOS）影视库，支持分类书架、全库搜索、电影与多季剧集详情、原画直链播放、离线下载与观看进度双向同步。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-fnos.akpkg",
+      "minVersion": "0.1.0",
+      "type": "source",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "媒体源",
+        "NAS",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-zspace",
+      "name": "极空间 (极影视)",
+      "author": "wushuo894",
+      "description": "接入极空间「极影视」媒体库服务（Emby 兼容协议），免重复刮削，支持海报墙、分类书架、全库搜索、原画直连播放、离线下载、收藏与观看进度双向同步。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-zspace.akpkg",
+      "minVersion": "0.1.0",
+      "type": "source",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "媒体源",
+        "NAS",
+        "官方"
+      ]
+    }
+  ]
+}
