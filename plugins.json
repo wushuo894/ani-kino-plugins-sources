@@ -139,6 +139,96 @@
         "刮削",
         "官方"
       ]
+    },
+    {
+      "id": "ani-kino-plugin-anilist",
+      "name": "AniList",
+      "author": "wushuo894",
+      "description": "接入 AniList 官方 GraphQL API，免 API Key 开箱即用，提供动漫与剧场版元数据、高清横幅剧照（Banner）、角色声优与评分。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-anilist.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-anilist/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-tvdb",
+      "name": "TheTVDB (v4)",
+      "author": "wushuo894",
+      "description": "接入 TheTVDB 官方 v4 API，支持欧美剧、长篇动漫与电影的规范分季分集、中文翻译、高清背景剧照、ClearLogo 与演职员信息。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-tvdb.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-tvdb/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-tvmaze",
+      "name": "TVmaze",
+      "author": "wushuo894",
+      "description": "接入 TVmaze 官方公开 API，免 API Key 开箱即用，专注欧美剧、英剧与综艺元数据、全部分集简介及高清单集剧照。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-tvmaze.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-tvmaze/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-mal",
+      "name": "MyAnimeList (Jikan)",
+      "author": "wushuo894",
+      "description": "通过 Jikan v4 官方公开接口接入 MyAnimeList，免 API Key 开箱即用，提供权威社区评分、日/英标题、声优表与分集标题。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-mal.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-mal/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-fanart",
+      "name": "Fanart.tv",
+      "author": "wushuo894",
+      "description": "接入 Fanart.tv 官方 v3 API，专精拉取高清无字 ClearLogo、高分辨率背景剧照（Fanart）与精致海报，适合配合仅更新图片或高质量封面美化。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-fanart.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-fanart/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
     }
   ]
 }
