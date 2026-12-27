@@ -2,6 +2,9 @@
   "tags": [
     "媒体源",
     "NAS",
+    "直播",
+    "网盘",
+    "主题",
     "弹幕",
     "刮削",
     "官方"
@@ -42,6 +45,80 @@
       "tags": [
         "媒体源",
         "NAS",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-iptv",
+      "name": "IPTV 直播源",
+      "author": "wushuo894",
+      "description": "订阅 M3U / M3U8 与 TXT 格式电视直播源，自动按分组生成频道书架、合并同名多线路，并由 libmpv 直接硬解播放。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-iptv.akpkg",
+      "minVersion": "0.1.0",
+      "type": "source",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-iptv/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "媒体源",
+        "直播",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-quark",
+      "name": "夸克网盘直连",
+      "author": "wushuo894",
+      "description": "免部署直接挂载夸克网盘影视目录，通过网页 Cookie 获取原画直链，支持目录书架、全盘搜索、剧集自动分集、外挂字幕与离线下载。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-quark.akpkg",
+      "minVersion": "0.1.0",
+      "type": "source",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-quark/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "媒体源",
+        "网盘",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-theme-cinema-gold",
+      "name": "黑金影院主题",
+      "author": "wushuo894",
+      "description": "私人影院风格的黑曜石与香槟金主题，深色沉浸尊贵、浅色温润典雅，纯 CSS 变量零脚本开销。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-theme-cinema-gold.akpkg",
+      "minVersion": "0.1.0",
+      "type": "theme",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-theme-cinema-gold/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "主题",
+        "官方"
+      ]
+    },
+    {
+      "id": "ani-kino-plugin-theme-sakura",
+      "name": "樱吹雪主题",
+      "author": "wushuo894",
+      "description": "二次元追番氛围的柔和樱粉主题，浅色通透粉白、深色夜樱靛紫，纯 CSS 变量即装即生效。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-theme-sakura.akpkg",
+      "minVersion": "0.1.0",
+      "type": "theme",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-theme-sakura/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "主题",
         "官方"
       ]
     }
