@@ -121,6 +121,24 @@
         "主题",
         "官方"
       ]
+    },
+    {
+      "id": "ani-kino-plugin-bangumi",
+      "name": "Bangumi 番组计划",
+      "author": "wushuo894",
+      "description": "接入 Bangumi（番组计划）官方 v0 API 进行动漫与三次元影视刮削，国内直连免 API Key，支持精准中文译名、角色声优与全集标题简介。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-bangumi.akpkg",
+      "minVersion": "0.1.0",
+      "type": "scraper",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-bangumi/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": [
+        "刮削",
+        "官方"
+      ]
     }
   ]
 }
