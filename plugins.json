@@ -37,7 +37,7 @@
       "description": "接入极空间「极影视」媒体库服务（Emby 兼容协议），免重复刮削，支持海报墙、分类书架、全库搜索、原画直连播放、离线下载、收藏与观看进度双向同步。",
       "owner": "wushuo894",
       "repo": "ani-kino-plugins",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "filename": "ani-kino-plugin-zspace.akpkg",
       "minVersion": "0.1.0",
       "type": "source",
