@@ -7,6 +7,7 @@
     "主题",
     "弹幕",
     "刮削",
+    "字幕",
     "官方"
   ],
   "plugins": [
@@ -229,6 +230,66 @@
         "刮削",
         "官方"
       ]
+    },
+    {
+      "id": "ani-kino-plugin-sub-assrt",
+      "name": "Assrt 伪射手字幕",
+      "author": "wushuo894",
+      "description": "接入 Assrt（伪射手）官方 v1 API，国内直连，覆盖丰富的中文电影、美剧与番剧 ASS/SRT 外挂字幕。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-sub-assrt.akpkg",
+      "minVersion": "0.1.0",
+      "type": "subtitle",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-sub-assrt/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": ["字幕", "官方"]
+    },
+    {
+      "id": "ani-kino-plugin-sub-opensubtitles",
+      "name": "OpenSubtitles",
+      "author": "wushuo894",
+      "description": "接入 OpenSubtitles 官方 REST v1 API，全球最大多语种字幕库，支持按片名、TMDB ID 与季集精准检索中/英/日外挂字幕。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-sub-opensubtitles.akpkg",
+      "minVersion": "0.1.0",
+      "type": "subtitle",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-sub-opensubtitles/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": ["字幕", "官方"]
+    },
+    {
+      "id": "ani-kino-plugin-sub-jimaku",
+      "name": "Jimaku 日漫字幕",
+      "author": "wushuo894",
+      "description": "接入 Jimaku.cc 官方 API，日漫日语原文字幕库，可按番名检索并配合 AI 翻译生成中日双语字幕。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-sub-jimaku.akpkg",
+      "minVersion": "0.1.0",
+      "type": "subtitle",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-sub-jimaku/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": ["字幕", "官方"]
+    },
+    {
+      "id": "ani-kino-plugin-sub-subdl",
+      "name": "SubDL 字幕",
+      "author": "wushuo894",
+      "description": "接入 SubDL 官方 REST API，覆盖欧美电影与剧集多语种字幕，支持按片名与季集检索中英字幕。",
+      "owner": "wushuo894",
+      "repo": "ani-kino-plugins",
+      "version": "1.0.0",
+      "filename": "ani-kino-plugin-sub-subdl.akpkg",
+      "minVersion": "0.1.0",
+      "type": "subtitle",
+      "icon": "https://raw.githubusercontent.com/wushuo894/ani-kino-plugins/main/ani-kino-plugin-sub-subdl/icon.svg",
+      "homepage": "https://github.com/wushuo894/ani-kino-plugins",
+      "tags": ["字幕", "官方"]
     }
   ]
 }

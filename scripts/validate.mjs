@@ -6,7 +6,7 @@ const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const indexPath = resolve(rootDir, 'plugins.json')
 
 const requiredFields = ['id', 'name', 'author', 'description', 'owner', 'repo', 'version', 'filename', 'minVersion', 'type']
-const allowedTypes = new Set(['source', 'danmaku', 'scraper', 'shader', 'theme'])
+const allowedTypes = new Set(['source', 'danmaku', 'scraper', 'subtitle', 'shader', 'theme'])
 const semverReg = /^\d+\.\d+\.\d+([-.][0-9A-Za-z.]+)?$/
 
 let data
