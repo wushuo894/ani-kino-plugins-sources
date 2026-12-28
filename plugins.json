@@ -18,7 +18,7 @@
       "description": "接入飞牛私有云（fnOS）影视库，支持分类书架、全库搜索、电影与多季剧集详情、原画直链播放、离线下载与观看进度双向同步。",
       "owner": "wushuo894",
       "repo": "ani-kino-plugins",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "filename": "ani-kino-plugin-fnos.akpkg",
       "minVersion": "1.0.4",
       "type": "source",
