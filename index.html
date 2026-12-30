@@ -562,6 +562,11 @@
         const repo = encodeURIComponent(plugin.repo || '');
         const filename = encodeURIComponent(plugin.filename || '');
         if (!owner || !repo || !filename) return '';
+        // 官方插件按清单版本分组发布，下载地址跟随索引中的版本。
+        if (owner === 'wushuo894' && repo === 'ani-kino-plugins' && plugin.version) {
+          const tag = encodeURIComponent('v' + String(plugin.version).replace(/^v/, ''));
+          return `https://github.com/${owner}/${repo}/releases/download/${tag}/${filename}`;
+        }
         return `https://github.com/${owner}/${repo}/releases/latest/download/${filename}`;
       }
 
