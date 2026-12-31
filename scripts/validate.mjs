@@ -6,8 +6,9 @@ const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const indexPath = resolve(rootDir, 'plugins.json')
 
 const requiredFields = ['id', 'name', 'author', 'description', 'owner', 'repo', 'version', 'filename', 'minVersion', 'type']
-const allowedTypes = new Set(['source', 'danmaku', 'scraper', 'subtitle', 'shader', 'theme'])
+const allowedTypes = new Set(['source', 'danmaku', 'scraper', 'subtitle', 'shader', 'theme', 'notification'])
 const semverReg = /^\d+\.\d+\.\d+([-.][0-9A-Za-z.]+)?$/
+const serverSemver = /^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/
 
 let data
 try {
@@ -59,6 +60,18 @@ for (const [index, plugin] of (data.plugins || []).entries()) {
 
   if (plugin?.minVersion && !semverReg.test(plugin.minVersion)) {
     errors.push(`${prefix}: minVersion "${plugin.minVersion}" 不是合法的版本号格式`)
+  }
+
+  // 保留未声明这两个字段的旧条目，并在发布索引前校验显式声明。
+  if (plugin?.supportsServer !== undefined && typeof plugin.supportsServer !== 'boolean') {
+    errors.push(`${prefix}: supportsServer 必须为布尔值`)
+  }
+  if (plugin?.minServerVersion !== undefined && (
+    plugin.supportsServer !== true ||
+    typeof plugin.minServerVersion !== 'string' ||
+    !serverSemver.test(plugin.minServerVersion)
+  )) {
+    errors.push(`${prefix}: minServerVersion 需要服务器支持声明及有效版本号`)
   }
 
   if (!Array.isArray(plugin?.tags) || plugin.tags.length === 0) {

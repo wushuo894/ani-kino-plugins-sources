@@ -524,6 +524,7 @@
         scraper: { label: '刮削源', cls: 'type-scraper' },
         subtitle: { label: '字幕源', cls: 'type-subtitle' },
         theme: { label: '主题', cls: 'type-theme' },
+        notification: { label: '通知插件', cls: 'type-other' },
       };
 
       const containerEl = document.getElementById('pluginContainer');
@@ -696,10 +697,18 @@
           authorSpan.textContent = '作者 ' + plugin.author;
           metaEl.appendChild(authorSpan);
         }
-        if (plugin.minVersion) {
+        if (plugin.minVersion && typeKey !== 'notification') {
           const minSpan = document.createElement('span');
           minSpan.textContent = 'AniKino ≥ ' + plugin.minVersion;
           metaEl.appendChild(minSpan);
+        }
+        // 与桌面端最低版本分开显示服务端兼容性。
+        if (typeof plugin.supportsServer === 'boolean') {
+          const compatibility = document.createElement('span');
+          compatibility.textContent = plugin.supportsServer
+            ? (plugin.minServerVersion ? 'AniKinoServer ≥ ' + plugin.minServerVersion : '支持 AniKinoServer')
+            : 'AniKino 客户端';
+          metaEl.appendChild(compatibility);
         }
         titleWrap.appendChild(metaEl);
         head.appendChild(titleWrap);
@@ -728,27 +737,30 @@
         const actions = document.createElement('div');
         actions.className = 'card-actions';
 
-        const installUrl = buildInstallUrl(plugin);
-        const installBtn = document.createElement('a');
-        installBtn.className = 'btn btn-primary install-btn';
-        installBtn.href = installUrl;
-        installBtn.appendChild(createSvgIcon('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>'));
-        installBtn.appendChild(document.createTextNode('一键安装'));
-        installBtn.addEventListener('click', () => {
-          showToast(`正在唤起 AniKino 安装「${plugin.name || plugin.id}」...`);
-        });
-        actions.appendChild(installBtn);
+        // 通知插件由服务器安装，下载按钮仍提供原始插件包。
+        if (typeKey !== 'notification') {
+          const installUrl = buildInstallUrl(plugin);
+          const installBtn = document.createElement('a');
+          installBtn.className = 'btn btn-primary install-btn';
+          installBtn.href = installUrl;
+          installBtn.appendChild(createSvgIcon('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>'));
+          installBtn.appendChild(document.createTextNode('一键安装'));
+          installBtn.addEventListener('click', () => {
+            showToast(`正在唤起 AniKino 安装「${plugin.name || plugin.id}」...`);
+          });
+          actions.appendChild(installBtn);
 
-        const copyBtn = document.createElement('button');
-        copyBtn.type = 'button';
-        copyBtn.className = 'btn icon-action-btn';
-        copyBtn.title = '复制一键安装链接';
-        copyBtn.appendChild(createSvgIcon('<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>'));
-        copyBtn.addEventListener('click', async () => {
-          const ok = await copyText(installUrl);
-          showToast(ok ? '已复制安装链接' : '复制失败，请手动复制');
-        });
-        actions.appendChild(copyBtn);
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.className = 'btn icon-action-btn';
+          copyBtn.title = '复制一键安装链接';
+          copyBtn.appendChild(createSvgIcon('<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>'));
+          copyBtn.addEventListener('click', async () => {
+            const ok = await copyText(installUrl);
+            showToast(ok ? '已复制安装链接' : '复制失败，请手动复制');
+          });
+          actions.appendChild(copyBtn);
+        }
 
         const dlUrl = buildDownloadUrl(plugin);
         if (dlUrl) {
